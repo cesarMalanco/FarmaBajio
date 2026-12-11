@@ -34,7 +34,7 @@ docker compose up -d mongo1
 Inicializar el replica set:
 
 ```bash
-docker compose exec -T mongo1 mongosh --quiet < scripts/inicializar_replicas.js
+docker compose exec -T mongo1 mongosh --quiet < scripts/inicializar_replica.js
 ```
 
 Verificar que el servidor sea primario:
