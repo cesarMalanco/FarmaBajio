@@ -1,0 +1,21 @@
+{
+    "_id": "REC-001",
+    "paciente_id": "PAC-001",
+    "medico_id": "MED-001",
+    "fecha": {
+        "$date": "2026-12-11T00:00:00Z"
+    },
+    "sucursal": "Aguascalientes",
+    "medicamentos": [
+        {
+            "medicamento_id": "FAR-001",
+            "nombre": "Ibuprofeno",
+            "dosis": "200 mg"
+        },
+        {
+            "medicamento_id": "FAR-002",
+            "nombre": "Naproxeno",
+            "dosis": "500 mg"
+        }
+    ]
+}

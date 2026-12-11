@@ -1,0 +1,9 @@
+{
+    "folio": "VEN-00001",
+    "sucursal": "Aguascalientes",
+    "fecha": {
+        "$date": "2026-12-11T00:00:00Z"
+    },
+    "cliente": "CLI-001",
+    "total": 777.50
+}
